@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberlight Cottage — a point-and-click tale</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #141a36;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    width: min(1280px, 96vw);
+    height: auto;
+    image-rendering: auto;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+    border: 4px solid #4e3423;
+    border-radius: 6px;
+    cursor: default;
+  }
+  #help {
+    color: #f7ead0;
+    font-size: 14px;
+    margin-top: 10px;
+    opacity: 0.85;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">Click the glowing hotspots &middot; 1 / 2 select an inventory item &middot; Esc deselects</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
